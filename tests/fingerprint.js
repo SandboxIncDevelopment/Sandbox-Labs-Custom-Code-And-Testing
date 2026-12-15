@@ -35,12 +35,14 @@ module.exports = function fingerprint() {
   };
 
   // Third-party and custom scripts on the page (reported separately).
-  const scripts = tally(
+  // Listed once each: some third-party scripts add a second copy of their own
+  // tag at run time, so how many copies there are is not stable.
+  const scripts = Array.from(new Set(
     q('script[src]')
       .map((s) => s.src)
       .filter((u) => !/website-files\.com|cloudfront\.net|googleapis\.com|gstatic\.com|googletagmanager\.com|google-analytics\.com/.test(u))
       .filter((u) => new URL(u).origin !== location.origin)
-  );
+  )).sort();
 
   const behaviour = {
     title: document.title,
