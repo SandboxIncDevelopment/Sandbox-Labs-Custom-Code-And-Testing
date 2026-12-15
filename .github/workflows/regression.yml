@@ -105,6 +105,7 @@ jobs:
             echo "Baseline unchanged."
           else
             git commit -m "Record regression baseline from $BASE_URL"
+            git pull --rebase
             git push
           fi
 
