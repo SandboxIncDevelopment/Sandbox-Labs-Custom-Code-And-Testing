@@ -1,0 +1,62 @@
+{
+  "title": "LiUNA 506 Journeys Website",
+  "lang": "en",
+  "htmlClasses": [],
+  "globals": [
+    "jQuery",
+    "Webflow",
+    "gsap",
+    "ScrollTrigger",
+    "SplitType"
+  ],
+  "headings": [
+    "h1: Inspiring the next generation of tradespeople",
+    "h2: LiUNA 506",
+    "h2: Credits"
+  ],
+  "landmarks": {
+    "header": 1,
+    "nav": [
+      "(no label)"
+    ],
+    "main": 0,
+    "footer": 1
+  },
+  "skipLink": [
+    "#main"
+  ],
+  "navLinks": [
+    "Skip to content -> /liuna-506-casestudy#main",
+    " -> /",
+    "Our approach -> /our-approach",
+    "Intro to AI -> /intro-to-ai",
+    "AI-Accelerator -> /accelerator-program",
+    "Sandbox Inc. -> https://www.sandboxinc.ca/"
+  ],
+  "currentPage": [],
+  "scrollAnimations": {
+    "total": 1,
+    "revealed": 1
+  },
+  "images": {
+    "total": 8,
+    "missingAlt": 0,
+    "decorative": 7
+  },
+  "media": [
+    "iframe | https://player.vimeo.com/video/1129291678?autoplay=1&muted=1&badge=0&autopause=0&player_id=0&app_id=58479",
+    "iframe | https://player.vimeo.com/video/1129291712?background=1&muted=1&loop=1&autopause=0",
+    "iframe | https://player.vimeo.com/video/1131441204?background=1&muted=1&loop=1&autopause=0",
+    "iframe | https://player.vimeo.com/video/1131476539?background=1&autoplay=1&muted=1&badge=0&autopause=0&player_id=0&app_id=58479"
+  ],
+  "dialogs": {
+    "total": 0,
+    "openOnLoad": 0
+  },
+  "expanders": {
+    "total": 1,
+    "open": 0
+  },
+  "tabs": [],
+  "forms": []
+}

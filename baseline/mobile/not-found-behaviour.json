@@ -1,0 +1,53 @@
+{
+  "title": "Not Found",
+  "lang": "en",
+  "htmlClasses": [],
+  "globals": [
+    "jQuery",
+    "Webflow",
+    "gsap",
+    "ScrollTrigger",
+    "SplitType"
+  ],
+  "headings": [
+    "h1: 404"
+  ],
+  "landmarks": {
+    "header": 1,
+    "nav": [
+      "(no label)"
+    ],
+    "main": 0,
+    "footer": 1
+  },
+  "skipLink": [],
+  "navLinks": [
+    " -> /this-page-does-not-exist",
+    "Our Approach -> /our-approach",
+    "AI-Accelerator -> /accelerator-program",
+    "Sandbox Inc. -> https://www.sandboxinc.ca/"
+  ],
+  "currentPage": [],
+  "scrollAnimations": {
+    "total": 1,
+    "revealed": 1
+  },
+  "images": {
+    "total": 3,
+    "missingAlt": 0,
+    "decorative": 2
+  },
+  "media": [
+    "iframe | https://player.vimeo.com/video/794244351?h=1bcdcfd0b2&badge=0&autopause=0&&background=1&muted=1&player_id=0&app_id=58479"
+  ],
+  "dialogs": {
+    "total": 0,
+    "openOnLoad": 0
+  },
+  "expanders": {
+    "total": 1,
+    "open": 0
+  },
+  "tabs": [],
+  "forms": []
+}

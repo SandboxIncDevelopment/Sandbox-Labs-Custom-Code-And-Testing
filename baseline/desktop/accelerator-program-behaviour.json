@@ -1,0 +1,105 @@
+{
+  "title": "Accelerator Program",
+  "lang": "en",
+  "htmlClasses": [],
+  "globals": [
+    "jQuery",
+    "Webflow",
+    "gsap",
+    "ScrollTrigger",
+    "SplitType"
+  ],
+  "headings": [
+    "h1: Public-Interest AI Accelerator",
+    "h2: Overview",
+    "h2: Why a Public-Interest AI Accelerator?",
+    "h2: A Look into our First Edition – Spring 2026",
+    "h2: Session schedule",
+    "h3: Introduction: AI & Public-Interest AI",
+    "h3: AI Today: Supply Chains & Geopolitics",
+    "h3: AI Context for Action: Techno-Politics, Risks, and Opportunities for Democratic Societies",
+    "h3: Ethical AI: Governing AI in the Public Interest",
+    "h3: AI & Law: Rights & Limitations of Rights",
+    "h3: Building & Implementing Public AI: Technology & Policy",
+    "h3: AI for Government & Social Impact",
+    "h3: Public-Interest AI in Catalonia: Leading-Edge Innovation on the Ground",
+    "h3: Final Project Showcase & Networking Event",
+    "h2: SPEAKERS",
+    "h3: Meet some of our speakers",
+    "h3: Patricia Mangeol",
+    "h2: Patricia Mangeol",
+    "h3: Albert Cañigueral Bagó",
+    "h2: Albert Cañigueral Bagó",
+    "h3: Felix Sieker",
+    "h2: Felix Sieker",
+    "h3: Alek Tarkowski",
+    "h2: Alek Tarkowski",
+    "h3: Simona Levi",
+    "h2: Simona Levi",
+    "h3: Javi Creus",
+    "h2: Javi Creus",
+    "h3: B Cavello",
+    "h2: B Cavello",
+    "h3: Tatiana Fernández",
+    "h2: Tatiana Fernández",
+    "h3: Maja Bogataj Jančič",
+    "h2: Maja Bogataj Jančič",
+    "h3: Migle Laukyte",
+    "h2: Migle Laukyte",
+    "h3: Joshua Tan",
+    "h2: Joshua Tan",
+    "h3: Rodrigo Cetina",
+    "h2: Rodrigo Cetina",
+    "h2: next cohort",
+    "h3: Stay connect and join the next cohort",
+    "h2: Who we are",
+    "h3: Boaz Beeri",
+    "h3: Patricia Mangeol",
+    "h3: Luca Cominassi",
+    "h2: Interested and want to learn more? Reach out and we will be in touch.",
+    "h1: Public-InterestAI Accelerator Program"
+  ],
+  "landmarks": {
+    "header": 1,
+    "nav": [
+      "(no label)"
+    ],
+    "main": 0,
+    "footer": 1
+  },
+  "skipLink": [
+    "#main"
+  ],
+  "navLinks": [
+    "Skip to content -> /accelerator-program#main",
+    " -> /",
+    "Our approach -> /our-approach",
+    "Intro to AI -> /intro-to-ai",
+    "AI-Accelerator -> /accelerator-program",
+    "Sandbox Inc. -> https://www.sandboxinc.ca/"
+  ],
+  "currentPage": [
+    "AI-Accelerator",
+    "AI-Accelerator"
+  ],
+  "scrollAnimations": {
+    "total": 11,
+    "revealed": 10
+  },
+  "images": {
+    "total": 24,
+    "missingAlt": 0,
+    "decorative": 23
+  },
+  "media": [],
+  "dialogs": {
+    "total": 12,
+    "openOnLoad": 0
+  },
+  "expanders": {
+    "total": 25,
+    "open": 0
+  },
+  "tabs": [],
+  "forms": []
+}

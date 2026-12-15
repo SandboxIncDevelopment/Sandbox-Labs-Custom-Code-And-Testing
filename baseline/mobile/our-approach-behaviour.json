@@ -1,0 +1,88 @@
+{
+  "title": "Our Approach",
+  "lang": "en",
+  "htmlClasses": [],
+  "globals": [
+    "jQuery",
+    "Webflow",
+    "gsap",
+    "ScrollTrigger",
+    "SplitType",
+    "Vimeo"
+  ],
+  "headings": [
+    "h1: Our approach",
+    "h2: Project alignment",
+    "h2: User research",
+    "h2: Ideation and user testing",
+    "h2: Prototyping",
+    "h2: Solutions development and dissemination",
+    "h2: RESEARCH AND INSIGHTS",
+    "h3: The Apprenticeship Journeys Platform: Background Research",
+    "h3: Changing the Narrative: New Strategies to Enhance Access to Post-Secondary Education in the Age of Digital Media and Technology",
+    "h3: The future of AI: Harnessing the power of AI to improve children’s lives (Research Contribution)",
+    "h3: Changing Views of Washington Parents and Young Adults on College and Financial Aid After the 2025 WA Grant Campaign",
+    "h2: CASE STUDIES",
+    "h1: Our approach",
+    "h1: Our approach",
+    "h2: Methodology",
+    "h3: About our process",
+    "h3: Project Alignment",
+    "h3: User Research",
+    "h3: Ideation and User Testing",
+    "h3: Prototyping",
+    "h3: Solutions development and dissemination",
+    "h2: Case studies",
+    "h3: LiUNA Journeys Website",
+    "h3: @CollegeToolkit",
+    "h3: @CollegeToolkit",
+    "h3: LiUNA Journeys Website",
+    "h3: DIVE Video Driven Learning",
+    "h1: Transforming bright ideas into bold realities."
+  ],
+  "landmarks": {
+    "header": 1,
+    "nav": [
+      "(no label)"
+    ],
+    "main": 0,
+    "footer": 1
+  },
+  "skipLink": [
+    "#main"
+  ],
+  "navLinks": [
+    "Skip to content -> /our-approach#main",
+    " -> /",
+    "Our approach -> /our-approach",
+    "Intro to AI -> /intro-to-ai",
+    "AI-Accelerator -> /accelerator-program",
+    "Sandbox Inc. -> https://www.sandboxinc.ca/"
+  ],
+  "currentPage": [
+    "Our approach",
+    "Our approach"
+  ],
+  "scrollAnimations": {
+    "total": 1,
+    "revealed": 1
+  },
+  "images": {
+    "total": 19,
+    "missingAlt": 0,
+    "decorative": 18
+  },
+  "media": [
+    "iframe | https://player.vimeo.com/video/1129291555?background=1&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1"
+  ],
+  "dialogs": {
+    "total": 0,
+    "openOnLoad": 0
+  },
+  "expanders": {
+    "total": 1,
+    "open": 0
+  },
+  "tabs": [],
+  "forms": []
+}

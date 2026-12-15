@@ -1,0 +1,64 @@
+{
+  "title": "Sandbox Labs",
+  "lang": "en",
+  "htmlClasses": [],
+  "globals": [
+    "jQuery",
+    "Webflow",
+    "gsap",
+    "ScrollTrigger",
+    "SplitType",
+    "Swiper"
+  ],
+  "headings": [
+    "h1: A research andinnovation team witha social mission.",
+    "h2: Who we are",
+    "h3: We navigate complexity",
+    "h3: We bridge disciplines",
+    "h3: We innovate in the public interest",
+    "h3: We build partnerships",
+    "h2: AI - Accelerator"
+  ],
+  "landmarks": {
+    "header": 1,
+    "nav": [
+      "(no label)"
+    ],
+    "main": 0,
+    "footer": 1
+  },
+  "skipLink": [
+    "#main"
+  ],
+  "navLinks": [
+    "Skip to content -> /#main",
+    " -> /",
+    "Our approach -> /our-approach",
+    "Intro to AI -> /intro-to-ai",
+    "AI-Accelerator -> /accelerator-program",
+    "Sandbox Inc. -> https://www.sandboxinc.ca/"
+  ],
+  "currentPage": [],
+  "scrollAnimations": {
+    "total": 10,
+    "revealed": 10
+  },
+  "images": {
+    "total": 5,
+    "missingAlt": 0,
+    "decorative": 2
+  },
+  "media": [
+    "iframe | https://player.vimeo.com/video/1138933769?background=1"
+  ],
+  "dialogs": {
+    "total": 0,
+    "openOnLoad": 0
+  },
+  "expanders": {
+    "total": 1,
+    "open": 0
+  },
+  "tabs": [],
+  "forms": []
+}

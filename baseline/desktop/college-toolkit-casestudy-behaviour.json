@@ -1,0 +1,64 @@
+{
+  "title": "@CollegeToolkit",
+  "lang": "en",
+  "htmlClasses": [],
+  "globals": [
+    "jQuery",
+    "Webflow",
+    "gsap",
+    "ScrollTrigger",
+    "SplitType",
+    "Vimeo"
+  ],
+  "headings": [
+    "h1: Toolkit for college access and success",
+    "h2: Lumina + WSAC",
+    "h2: Credits"
+  ],
+  "landmarks": {
+    "header": 1,
+    "nav": [
+      "(no label)"
+    ],
+    "main": 0,
+    "footer": 1
+  },
+  "skipLink": [
+    "#main"
+  ],
+  "navLinks": [
+    "Skip to content -> /college-toolkit-casestudy#main",
+    " -> /",
+    "Our approach -> /our-approach",
+    "Intro to AI -> /intro-to-ai",
+    "AI-Accelerator -> /accelerator-program",
+    "Sandbox Inc. -> https://www.sandboxinc.ca/"
+  ],
+  "currentPage": [],
+  "scrollAnimations": {
+    "total": 1,
+    "revealed": 1
+  },
+  "images": {
+    "total": 9,
+    "missingAlt": 0,
+    "decorative": 8
+  },
+  "media": [
+    "iframe | https://player.vimeo.com/video/1129291555?background=1&autoplay=1&loop=1&muted=1&badge=0&autopause=0&player_id=0&app_id=58479",
+    "iframe | https://player.vimeo.com/video/1129291612?background=1&muted=1&loop=1&autopause=false",
+    "iframe | https://player.vimeo.com/video/1131416775?autoplay=1&muted=1&badge=0&autopause=0&loop=1&player_id=0&app_id=58479",
+    "iframe | https://player.vimeo.com/video/1131418515?autoplay=1&muted=1&badge=0&autopause=0&player_id=0&app_id=58479",
+    "iframe | https://player.vimeo.com/video/1131477692?background=1&autoplay=1&muted=1&badge=0&autopause=0&player_id=0&app_id=58479"
+  ],
+  "dialogs": {
+    "total": 0,
+    "openOnLoad": 0
+  },
+  "expanders": {
+    "total": 1,
+    "open": 0
+  },
+  "tabs": [],
+  "forms": []
+}
