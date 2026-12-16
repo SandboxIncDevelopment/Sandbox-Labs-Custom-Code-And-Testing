@@ -6,8 +6,8 @@ This report is produced by automated checks. They find a share of real problems,
 
 ## Summary
 
-- **WCAG 2.2 A/AA failures:** 4 rules, 47 elements.
-- **By severity:** 47 serious.
+- **WCAG 2.2 A/AA failures:** 3 rules, 29 elements.
+- **By severity:** 29 serious.
 - **Best-practice findings:** 3 rules, 113 elements.
 - **Needs a human decision:** 4 rules, 158 elements.
 
@@ -15,34 +15,9 @@ This report is produced by automated checks. They find a share of real problems,
 
 | Rule | Severity | WCAG | Pages | Elements |
 |---|---|---|---|---|
-| [ARIA commands must have an accessible name](https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright) | serious | 4.1.2 | 1 | 18 |
 | [Links must have discernible text](https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright) | serious | 2.4.4, 4.1.2 | 1 | 16 |
 | [Frames must have an accessible name](https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright) | serious | 4.1.2 | 5 | 12 |
 | [Elements must only use permitted ARIA attributes](https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright) | serious | 4.1.2 | 1 | 1 |
-
-### ARIA commands must have an accessible name
-
-Rule `aria-command-name`. Pages: accelerator-program.
-
-- **accelerator-program** `#RKLvFxycZFWcaRx12SCqU`
-  - `<div class="speakers-card card-2027" aria-controls="fs-modal-4-popup" id="RKLvFxycZFWcaRx12SCqU" fs-modal-element="open-4" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
-  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
-- **accelerator-program** `#\35 jV4ZbRauc3iBoRwxOZ3p`
-  - `<div class="speakers-card card-2027" aria-controls="fs-modal-3-popup" id="5jV4ZbRauc3iBoRwxOZ3p" fs-modal-element="open-3" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
-  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
-- **accelerator-program** `#UA8Maff0lmSqraa7R6E4w`
-  - `<div class="speakers-card card-2027" aria-controls="fs-modal-5-popup" id="UA8Maff0lmSqraa7R6E4w" fs-modal-element="open-5" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
-  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
-- **accelerator-program** `#\34 HyAesifjgr2D0y9ompDD`
-  - `<div class="speakers-card card-2027" aria-controls="fs-modal-6-popup" id="4HyAesifjgr2D0y9ompDD" fs-modal-element="open-6" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
-  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
-- **accelerator-program** `#jqTfGMEo9WU7U6dD2SOLh`
-  - `<div class="speakers-card card-2027" aria-controls="fs-modal-7-popup" id="jqTfGMEo9WU7U6dD2SOLh" fs-modal-element="open-7" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
-  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
-- **accelerator-program** `#K_FV4TEzeiDwI7Xk_OM7x`
-  - `<div class="speakers-card card-2027" aria-controls="fs-modal-8-popup" id="K_FV4TEzeiDwI7Xk_OM7x" fs-modal-element="open-8" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
-  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
-- ...and 12 more.
 
 ### Links must have discernible text
 
@@ -174,7 +149,7 @@ Pressing Tab from the top of each page to the end.
 
 | Page | Tab stops | Reached the end | Skip link | No visible focus | Focus on hidden element | Focus covered | Mouse-only controls | Video frames in tab order |
 |---|---|---|---|---|---|---|---|---|
-| accelerator-program | 52 | yes | yes | 0 | 0 | 2 | 5 | 0 |
+| accelerator-program | 43 | yes | yes | 0 | 0 | 0 | 5 | 0 |
 | college-toolkit-casestudy | 21 | yes | yes | 0 | 0 | 0 | 0 | 5 |
 | dive-casestudy | 17 | yes | yes | 0 | 0 | 0 | 0 | 1 |
 | home | 21 | yes | yes | 0 | 0 | 0 | 0 | 1 |
@@ -187,7 +162,7 @@ Pressing Tab from the top of each page to the end.
 
 | Page | Tab stops | Reached the end | Skip link | No visible focus | Focus on hidden element | Focus covered | Mouse-only controls | Video frames in tab order |
 |---|---|---|---|---|---|---|---|---|
-| accelerator-program | 59 | yes | yes | 0 | 0 | 2 | 0 | 0 |
+| accelerator-program | 50 | yes | yes | 0 | 0 | 0 | 0 | 0 |
 | college-toolkit-casestudy | 18 | yes | yes | 0 | 0 | 0 | 0 | 5 |
 | dive-casestudy | 14 | yes | yes | 0 | 0 | 0 | 0 | 1 |
 | home | 18 | yes | yes | 0 | 0 | 3 | 0 | 1 |
@@ -200,7 +175,6 @@ Pressing Tab from the top of each page to the end.
 
 The focused element sits underneath something else, such as a fixed navigation bar.
 
-- **accelerator-program**: `div#K2zO3C6zsAaJXnzn5cnQY.speakers-card "Javi CreusIdeasForChangeJavier Creus is a strategist, entrep"` (desktop only), `div#GWaadLDN1VO84RUls4-6c.speakers-card "B CavelloAspen InstituteB Cavello is a technology and facili"` (desktop only), `div#x1pEXvMRcftkzUE48X-sH.speakers-card "Tatiana FernándezSharedAgendasTatiana Fernández is an econom"` (mobile only), `div#WRK_hEu24iKZL7AW9I6g3.speakers-card "Maja Bogataj JančičOpen Data and Intellectual Property Insti"` (mobile only)
 - **home**: `a.link-4 "Sandbox Inc."` (mobile only), `a.ai-accelerator-hero-link "Our approach"` (mobile only), `a.ai-accelerator-hero-link "Explore our team"` (mobile only)
 
 ### Controls that only work with a mouse
