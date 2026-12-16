@@ -1,23 +1,48 @@
 # Accessibility audit: sb-website-2024-test-c213fc9a42258a47f6.webflow.io
 
-Run 2026-12-15 against https://sb-website-2024-test-c213fc9a42258a47f6.webflow.io. 8 pages, at desktop and mobile sizes.
+Run 2026-12-16 against https://sb-website-2024-test-c213fc9a42258a47f6.webflow.io. 8 pages, at desktop and mobile sizes.
 
 This report is produced by automated checks. They find a share of real problems, not all of them: a screen reader pass and a human review of alt text, link wording and motion are still needed.
 
 ## Summary
 
-- **WCAG 2.2 A/AA failures:** 3 rules, 29 elements.
-- **By severity:** 29 serious.
-- **Best-practice findings:** 3 rules, 61 elements.
-- **Needs a human decision:** 3 rules, 133 elements.
+- **WCAG 2.2 A/AA failures:** 4 rules, 47 elements.
+- **By severity:** 47 serious.
+- **Best-practice findings:** 3 rules, 113 elements.
+- **Needs a human decision:** 4 rules, 158 elements.
 
 ## WCAG failures
 
 | Rule | Severity | WCAG | Pages | Elements |
 |---|---|---|---|---|
+| [ARIA commands must have an accessible name](https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright) | serious | 4.1.2 | 1 | 18 |
 | [Links must have discernible text](https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright) | serious | 2.4.4, 4.1.2 | 1 | 16 |
 | [Frames must have an accessible name](https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright) | serious | 4.1.2 | 5 | 12 |
 | [Elements must only use permitted ARIA attributes](https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright) | serious | 4.1.2 | 1 | 1 |
+
+### ARIA commands must have an accessible name
+
+Rule `aria-command-name`. Pages: accelerator-program.
+
+- **accelerator-program** `#RKLvFxycZFWcaRx12SCqU`
+  - `<div class="speakers-card card-2027" aria-controls="fs-modal-4-popup" id="RKLvFxycZFWcaRx12SCqU" fs-modal-element="open-4" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
+  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
+- **accelerator-program** `#\35 jV4ZbRauc3iBoRwxOZ3p`
+  - `<div class="speakers-card card-2027" aria-controls="fs-modal-3-popup" id="5jV4ZbRauc3iBoRwxOZ3p" fs-modal-element="open-3" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
+  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
+- **accelerator-program** `#UA8Maff0lmSqraa7R6E4w`
+  - `<div class="speakers-card card-2027" aria-controls="fs-modal-5-popup" id="UA8Maff0lmSqraa7R6E4w" fs-modal-element="open-5" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
+  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
+- **accelerator-program** `#\34 HyAesifjgr2D0y9ompDD`
+  - `<div class="speakers-card card-2027" aria-controls="fs-modal-6-popup" id="4HyAesifjgr2D0y9ompDD" fs-modal-element="open-6" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
+  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
+- **accelerator-program** `#jqTfGMEo9WU7U6dD2SOLh`
+  - `<div class="speakers-card card-2027" aria-controls="fs-modal-7-popup" id="jqTfGMEo9WU7U6dD2SOLh" fs-modal-element="open-7" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
+  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
+- **accelerator-program** `#K_FV4TEzeiDwI7Xk_OM7x`
+  - `<div class="speakers-card card-2027" aria-controls="fs-modal-8-popup" id="K_FV4TEzeiDwI7Xk_OM7x" fs-modal-element="open-8" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false" aria-roledescription="ope`
+  - Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
+- ...and 12 more.
 
 ### Links must have discernible text
 
@@ -81,7 +106,7 @@ Not WCAG failures on their own, but they usually make a page harder to use with 
 
 | Rule | Severity | WCAG | Pages | Elements |
 |---|---|---|---|---|
-| [All page content should be contained by landmarks](https://dequeuniversity.com/rules/axe/4.14/region?application=playwright) | moderate |  | 7 | 50 |
+| [All page content should be contained by landmarks](https://dequeuniversity.com/rules/axe/4.14/region?application=playwright) | moderate |  | 7 | 102 |
 | [The skip-link target should exist and be focusable](https://dequeuniversity.com/rules/axe/4.14/skip-link?application=playwright) | moderate |  | 6 | 6 |
 | [Document should have one main landmark](https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright) | moderate |  | 5 | 5 |
 
@@ -93,12 +118,12 @@ Rule `region`. Pages: accelerator-program, college-toolkit-casestudy, dive-cases
   - `<section class="standard-hero-section accelerator-override">`
   - Fix any of the following: Some page content is not contained by landmarks
 - **accelerator-program** `.ai-accelerator-buttons-and-photo-grid`
-  - `<section data-animate="fade" class="ai-accelerator-buttons-and-photo-grid" style="opacity: 1; visibility: inherit;">`
+  - `<section class="ai-accelerator-buttons-and-photo-grid">`
   - Fix any of the following: Some page content is not contained by landmarks
-- **accelerator-program** `#why-this-accelerator`
-  - `<section id="why-this-accelerator" class="why-public-interest-section">`
+- **accelerator-program** `.overview-section`
+  - `<section id="Who-We-Are-Section" class="overview-section accelerator-2027">`
   - Fix any of the following: Some page content is not contained by landmarks
-- ...and 47 more.
+- ...and 99 more.
 
 ### The skip-link target should exist and be focusable
 
@@ -137,7 +162,8 @@ The scanner could not tell whether these pass, most often colour contrast over a
 | Rule | Severity | WCAG | Pages | Elements |
 |---|---|---|---|---|
 | [Frames should be tested with axe-core](https://dequeuniversity.com/rules/axe/4.14/frame-tested?application=playwright) | critical |  | 6 | 13 |
-| [Elements must meet minimum color contrast ratio thresholds](https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright) | serious | 1.4.3 | 4 | 119 |
+| [Elements must meet minimum color contrast ratio thresholds](https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright) | serious | 1.4.3 | 4 | 142 |
+| [Elements must have their visible text as part of their accessible name](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright) | serious | 2.5.3 | 1 | 2 |
 | [Elements must only use permitted ARIA attributes](https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright) | serious | 4.1.2 | 1 | 1 |
 
 ## Keyboard walk
@@ -148,7 +174,7 @@ Pressing Tab from the top of each page to the end.
 
 | Page | Tab stops | Reached the end | Skip link | No visible focus | Focus on hidden element | Focus covered | Mouse-only controls | Video frames in tab order |
 |---|---|---|---|---|---|---|---|---|
-| accelerator-program | 33 | yes | yes | 0 | 0 | 0 | 0 | 0 |
+| accelerator-program | 52 | yes | yes | 0 | 0 | 2 | 5 | 0 |
 | college-toolkit-casestudy | 21 | yes | yes | 0 | 0 | 0 | 0 | 5 |
 | dive-casestudy | 17 | yes | yes | 0 | 0 | 0 | 0 | 1 |
 | home | 21 | yes | yes | 0 | 0 | 0 | 0 | 1 |
@@ -161,7 +187,7 @@ Pressing Tab from the top of each page to the end.
 
 | Page | Tab stops | Reached the end | Skip link | No visible focus | Focus on hidden element | Focus covered | Mouse-only controls | Video frames in tab order |
 |---|---|---|---|---|---|---|---|---|
-| accelerator-program | 29 | yes | yes | 0 | 0 | 0 | 0 | 0 |
+| accelerator-program | 59 | yes | yes | 0 | 0 | 2 | 0 | 0 |
 | college-toolkit-casestudy | 18 | yes | yes | 0 | 0 | 0 | 0 | 5 |
 | dive-casestudy | 14 | yes | yes | 0 | 0 | 0 | 0 | 1 |
 | home | 18 | yes | yes | 0 | 0 | 3 | 0 | 1 |
@@ -174,7 +200,14 @@ Pressing Tab from the top of each page to the end.
 
 The focused element sits underneath something else, such as a fixed navigation bar.
 
+- **accelerator-program**: `div#K2zO3C6zsAaJXnzn5cnQY.speakers-card "Javi CreusIdeasForChangeJavier Creus is a strategist, entrep"` (desktop only), `div#GWaadLDN1VO84RUls4-6c.speakers-card "B CavelloAspen InstituteB Cavello is a technology and facili"` (desktop only), `div#x1pEXvMRcftkzUE48X-sH.speakers-card "Tatiana FernándezSharedAgendasTatiana Fernández is an econom"` (mobile only), `div#WRK_hEu24iKZL7AW9I6g3.speakers-card "Maja Bogataj JančičOpen Data and Intellectual Property Insti"` (mobile only)
 - **home**: `a.link-4 "Sandbox Inc."` (mobile only), `a.ai-accelerator-hero-link "Our approach"` (mobile only), `a.ai-accelerator-hero-link "Explore our team"` (mobile only)
+
+### Controls that only work with a mouse
+
+Styled as clickable but not reachable with Tab. This is a heuristic, so confirm by eye.
+
+- **accelerator-program**: `div.speakers-card "Patricia MangeolSandbox LabsPatricia Mangeol is the Director"` (desktop only), `div.speakers-card "Rodrigo Cetina PresuelUPF-Barcelona School of ManagementRodr"` (desktop only), `div.speakers-card "Albert Cañigueral BagóBarcelona Supercomputing CenterAlbert "` (desktop only), `div.speakers-card "Carole ViaeneOpen Earth FoundationCarole Viaene is a Senior "` (desktop only), `div.speakers-card "Stuart ElliottOECDStuart W. Elliott is a senior analyst at t"` (desktop only)
 
 ### Tab stops with no name
 
@@ -188,6 +221,7 @@ Focusable elements with no text or label.
 Focusable elements smaller than 24 by 24 CSS pixels (WCAG 2.5.8).
 
 - **Every page** (navigation and footer): `a.footer-link-2 "Our approach" (122x20)`, `a.footer-link-2 "Intro to AI" (122x20)`, `a.footer-link-2 "AI-Accelerator" (122x20)`, `a.footer-link-2 "Clients" (54x20)`, `a.footer-link-2 "Sandbox Inc" (98x20)`, `a.footer-link "info@sandboxinc.ca" (147x20)`, `a.footer-small-link-2 "Terms of use" (91x20)`, `a.footer-small-link-2 "Privacy policy" (100x20)`, `a.footer-link-2 "Our approach" (112x20)`, `a.footer-link-2 "Intro to AI" (112x20)`, `a.footer-link-2 "AI-Accelerator" (112x20)`, `a.footer-link-2 "Clients" (50x20)`, `a.footer-link-2 "Sandbox Inc" (88x20)`
+- **accelerator-program**: `a.link-5 "Sandbox Labs" (100x20)` (desktop only), `a.link-5 "Norrsken House Barcelona" (191x20)` (desktop only), `a.link-5 "Norrsken House Barcelona" (182x19)` (mobile only)
 - **intro-to-ai**: `button.gt "LLMs" (40x23)` (desktop only), `button.gt "AI agents" (67x23)` (desktop only), `a. "community of experts and practitioners" (312x23)` (desktop only), `a.footer-link-3 "Terms of use" (91x19)`, `a.footer-link-3 "Privacy policy" (100x19)`, `button.gt "patterns" (60x23)` (mobile only), `button.gt "generative AI" (95x23)` (mobile only), `button.gt "training text" (85x23)` (mobile only), `button.gt "model" (42x22)` (mobile only), `button.gt "neural network" (104x22)` (mobile only), and 4 more
 - **home**: `a.link-4 "Sandbox Inc." (102x23)` (mobile only)
 
@@ -204,10 +238,7 @@ Focusable elements smaller than 24 by 24 CSS pixels (WCAG 2.5.8).
 | Skip link is the first Tab stop | / | desktop | works | {"text":"Skip to content","href":"#main","onScreen":true} |
 | Skip link is visible when focused | / | desktop | works | Press Tab once on a freshly loaded page. |
 | Skip link moves keyboard focus past the navigation | / | desktop | does not work | {"afterEnter":{"focused":"section.standard-hero-section","inMain":false,"inNav":false},"afterTab":{"focused":"iframe.","inMain":false,"inNav":false}} |
-| Pop-up opens with Enter | /accelerator-program | desktop | works | Focus the first pop-up trigger and press Enter. |
-| Focus moves into the open pop-up | /accelerator-program | desktop | works | Checked right after opening. |
-| Pop-up closes with Escape | /accelerator-program | desktop | works | Press Escape while it is open. |
-| Focus returns to the trigger after closing | /accelerator-program | desktop | works | Checked after Escape. |
+| Pop-up opens with Enter | /accelerator-program | desktop | does not work | Focus the first pop-up trigger and press Enter. |
 | Pop-up opens with Enter | /intro-to-ai | desktop | works | Focus the first pop-up trigger and press Enter. |
 | Focus moves into the open pop-up | /intro-to-ai | desktop | works | Checked right after opening. |
 | Pop-up closes with Escape | /intro-to-ai | desktop | works | Press Escape while it is open. |
@@ -216,10 +247,7 @@ Focusable elements smaller than 24 by 24 CSS pixels (WCAG 2.5.8).
 | Skip link is the first Tab stop | / | mobile | works | {"text":"Skip to content","href":"#main","onScreen":true} |
 | Skip link is visible when focused | / | mobile | works | Press Tab once on a freshly loaded page. |
 | Skip link moves keyboard focus past the navigation | / | mobile | does not work | {"afterEnter":{"focused":"section.standard-hero-section","inMain":false,"inNav":false},"afterTab":{"focused":"iframe.","inMain":false,"inNav":false}} |
-| Pop-up opens with Enter | /accelerator-program | mobile | works | Focus the first pop-up trigger and press Enter. |
-| Focus moves into the open pop-up | /accelerator-program | mobile | works | Checked right after opening. |
-| Pop-up closes with Escape | /accelerator-program | mobile | works | Press Escape while it is open. |
-| Focus returns to the trigger after closing | /accelerator-program | mobile | works | Checked after Escape. |
+| Pop-up opens with Enter | /accelerator-program | mobile | does not work | Focus the first pop-up trigger and press Enter. |
 | Pop-up opens with Enter | /intro-to-ai | mobile | works | Focus the first pop-up trigger and press Enter. |
 | Focus moves into the open pop-up | /intro-to-ai | mobile | works | Checked right after opening. |
 | Pop-up closes with Escape | /intro-to-ai | mobile | works | Press Escape while it is open. |
