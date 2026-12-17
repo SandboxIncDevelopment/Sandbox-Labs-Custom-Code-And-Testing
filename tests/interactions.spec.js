@@ -46,13 +46,14 @@ test.describe('navigation', () => {
 test.describe('accelerator program', () => {
   test('a speaker pop-up opens and closes', async ({ page }) => {
     await open(page, '/accelerator-program');
-    const trigger = page.locator('[aria-haspopup="dialog"], [data-dialog-open], button[aria-controls]').first();
+    // Speaker cards first (Finsweet pop-up triggers), then generic dialog triggers.
+    const trigger = page.locator('[fs-modal-element^="open"], [aria-haspopup="dialog"], [data-dialog-open]').first();
     test.skip((await trigger.count()) === 0, 'no pop-up trigger on this page');
     await trigger.scrollIntoViewIfNeeded();
     await trigger.click();
     const dialog = page.locator('dialog[open], [role="dialog"]:visible').first();
     await expect(dialog).toBeVisible({ timeout: 5_000 });
     await page.keyboard.press('Escape');
-    await expect(page.locator('dialog[open]')).toHaveCount(0, { timeout: 5_000 });
+    await expect(page.locator('dialog[open], [role="dialog"]:visible')).toHaveCount(0, { timeout: 5_000 });
   });
 });
