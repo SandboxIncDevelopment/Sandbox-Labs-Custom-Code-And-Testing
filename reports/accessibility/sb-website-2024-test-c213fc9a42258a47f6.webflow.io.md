@@ -9,7 +9,7 @@ This report is produced by automated checks. They find a share of real problems,
 - **WCAG 2.2 A/AA failures:** 3 rules, 29 elements.
 - **By severity:** 29 serious.
 - **Best-practice findings:** 3 rules, 112 elements.
-- **Needs a human decision:** 4 rules, 161 elements.
+- **Needs a human decision:** 4 rules, 151 elements.
 
 ## WCAG failures
 
@@ -137,7 +137,7 @@ The scanner could not tell whether these pass, most often colour contrast over a
 | Rule | Severity | WCAG | Pages | Elements |
 |---|---|---|---|---|
 | [Frames should be tested with axe-core](https://dequeuniversity.com/rules/axe/4.14/frame-tested?application=playwright) | critical |  | 6 | 13 |
-| [Elements must meet minimum color contrast ratio thresholds](https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright) | serious | 1.4.3 | 4 | 145 |
+| [Elements must meet minimum color contrast ratio thresholds](https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright) | serious | 1.4.3 | 4 | 135 |
 | [Elements must have their visible text as part of their accessible name](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright) | serious | 2.5.3 | 1 | 2 |
 | [Elements must only use permitted ARIA attributes](https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright) | serious | 4.1.2 | 1 | 1 |
 
@@ -149,14 +149,14 @@ Pressing Tab from the top of each page to the end.
 
 | Page | Tab stops | Reached the end | Skip link | No visible focus | Focus on hidden element | Focus covered | Mouse-only controls | Video frames in tab order |
 |---|---|---|---|---|---|---|---|---|
-| accelerator-program | 45 | yes | yes | 0 | 0 | 0 | 5 | 0 |
-| college-toolkit-casestudy | 23 | yes | yes | 0 | 0 | 0 | 0 | 5 |
-| dive-casestudy | 19 | yes | yes | 0 | 0 | 0 | 0 | 1 |
-| home | 23 | yes | yes | 0 | 0 | 0 | 0 | 1 |
+| accelerator-program | 46 | yes | yes | 0 | 0 | 0 | 5 | 0 |
+| college-toolkit-casestudy | 24 | yes | yes | 0 | 0 | 0 | 0 | 5 |
+| dive-casestudy | 20 | yes | yes | 0 | 0 | 0 | 0 | 1 |
+| home | 24 | yes | yes | 0 | 0 | 0 | 0 | 1 |
 | intro-to-ai | 76 | yes | yes | 0 | 0 | 0 | 0 | 0 |
-| liuna-506-casestudy | 22 | yes | yes | 0 | 0 | 0 | 0 | 4 |
-| not-found | 16 | yes | no | 0 | 0 | 0 | 0 | 1 |
-| our-approach | 30 | yes | yes | 0 | 0 | 0 | 0 | 1 |
+| liuna-506-casestudy | 23 | yes | yes | 0 | 0 | 0 | 0 | 4 |
+| not-found | 17 | yes | no | 0 | 0 | 0 | 0 | 1 |
+| our-approach | 31 | yes | yes | 0 | 0 | 0 | 0 | 1 |
 
 ### mobile
 
@@ -166,7 +166,7 @@ Pressing Tab from the top of each page to the end.
 | college-toolkit-casestudy | 19 | yes | yes | 0 | 0 | 0 | 0 | 5 |
 | dive-casestudy | 15 | yes | yes | 0 | 0 | 0 | 0 | 1 |
 | home | 19 | yes | yes | 0 | 0 | 3 | 0 | 1 |
-| intro-to-ai | 72 | yes | yes | 0 | 0 | 0 | 0 | 0 |
+| intro-to-ai | 71 | yes | yes | 0 | 0 | 1 | 0 | 0 |
 | liuna-506-casestudy | 18 | yes | yes | 0 | 0 | 0 | 0 | 4 |
 | not-found | 13 | yes | no | 0 | 0 | 0 | 0 | 1 |
 | our-approach | 22 | yes | yes | 0 | 0 | 0 | 0 | 1 |
@@ -176,6 +176,7 @@ Pressing Tab from the top of each page to the end.
 The focused element sits underneath something else, such as a fixed navigation bar.
 
 - **home**: `a.link-4 "Sandbox Inc."` (mobile only), `a.ai-accelerator-hero-link "Our approach"` (mobile only), `a.ai-accelerator-hero-link "Explore our team"` (mobile only)
+- **intro-to-ai**: `button.risk-card "Data privacyData privacy is an individual’s ability to contr"` (mobile only)
 
 ### Controls that only work with a mouse
 
