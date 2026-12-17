@@ -54,8 +54,10 @@ test.describe('accelerator program', () => {
     await trigger.dispatchEvent('click');
     const dialog = page.locator('dialog[open], [role="dialog"]:visible').first();
     await expect(dialog).toBeVisible({ timeout: 5_000 });
+    // The pop-up ignores clicks while its opening animation runs, so give it a moment.
+    await page.waitForTimeout(1_000);
     // Close with the pop-up's own close button when it has one, otherwise with Escape.
-    const close = dialog.locator('[fs-modal-element^="close"], [aria-label*="close" i]').first();
+    const close = dialog.locator('[aria-label*="close" i]').or(dialog.locator('[fs-modal-element^="close"]')).first();
     if (await close.count()) await close.dispatchEvent('click');
     else await page.keyboard.press('Escape');
     await expect(page.locator('dialog[open], [role="dialog"]:visible')).toHaveCount(0, { timeout: 5_000 });
