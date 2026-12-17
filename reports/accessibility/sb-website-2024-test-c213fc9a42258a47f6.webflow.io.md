@@ -6,10 +6,10 @@ This report is produced by automated checks. They find a share of real problems,
 
 ## Summary
 
-- **WCAG 2.2 A/AA failures:** 3 rules, 29 elements.
-- **By severity:** 29 serious.
+- **WCAG 2.2 A/AA failures:** 2 rules, 28 elements.
+- **By severity:** 28 serious.
 - **Best-practice findings:** 3 rules, 112 elements.
-- **Needs a human decision:** 4 rules, 151 elements.
+- **Needs a human decision:** 4 rules, 141 elements.
 
 ## WCAG failures
 
@@ -17,7 +17,6 @@ This report is produced by automated checks. They find a share of real problems,
 |---|---|---|---|---|
 | [Links must have discernible text](https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright) | serious | 2.4.4, 4.1.2 | 1 | 16 |
 | [Frames must have an accessible name](https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright) | serious | 4.1.2 | 5 | 12 |
-| [Elements must only use permitted ARIA attributes](https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright) | serious | 4.1.2 | 1 | 1 |
 
 ### Links must have discernible text
 
@@ -66,14 +65,6 @@ Rule `frame-title`. Pages: college-toolkit-casestudy, dive-casestudy, home, liun
   - `<iframe src="https://player.vimeo.com/video/1040887545?autoplay=1&muted=1&badge=0&loop=1&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="posi`
   - Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's default semantics were not overridden with role="none" or role="pre
 - ...and 6 more.
-
-### Elements must only use permitted ARIA attributes
-
-Rule `aria-prohibited-attr`. Pages: home.
-
-- **home** `.paragraph---l-3`
-  - `<p class="paragraph---l-3 centre-align sb-hero-in" aria-label="Where research and creative minds converge to investigate problems, generate ideas, and bring solutions to life that empower learners, communities, and organ`
-  - Fix all of the following: aria-label attribute cannot be used on "p" elements with no valid role attribute.
 
 ## Best-practice findings
 
@@ -137,7 +128,7 @@ The scanner could not tell whether these pass, most often colour contrast over a
 | Rule | Severity | WCAG | Pages | Elements |
 |---|---|---|---|---|
 | [Frames should be tested with axe-core](https://dequeuniversity.com/rules/axe/4.14/frame-tested?application=playwright) | critical |  | 6 | 13 |
-| [Elements must meet minimum color contrast ratio thresholds](https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright) | serious | 1.4.3 | 4 | 135 |
+| [Elements must meet minimum color contrast ratio thresholds](https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright) | serious | 1.4.3 | 4 | 125 |
 | [Elements must have their visible text as part of their accessible name](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright) | serious | 2.5.3 | 1 | 2 |
 | [Elements must only use permitted ARIA attributes](https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright) | serious | 4.1.2 | 1 | 1 |
 
