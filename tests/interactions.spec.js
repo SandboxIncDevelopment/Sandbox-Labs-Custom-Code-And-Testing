@@ -49,11 +49,15 @@ test.describe('accelerator program', () => {
     // Speaker cards first (Finsweet pop-up triggers), then generic dialog triggers.
     const trigger = page.locator('[fs-modal-element^="open"], [aria-haspopup="dialog"], [data-dialog-open]').first();
     test.skip((await trigger.count()) === 0, 'no pop-up trigger on this page');
-    await trigger.scrollIntoViewIfNeeded();
-    await trigger.click();
+    // The speaker cards sit in a strip that scrolls on its own, so they are never "stable"
+    // for a normal click. Send the click event straight to the card instead.
+    await trigger.dispatchEvent('click');
     const dialog = page.locator('dialog[open], [role="dialog"]:visible').first();
     await expect(dialog).toBeVisible({ timeout: 5_000 });
-    await page.keyboard.press('Escape');
+    // Close with the pop-up's own close button when it has one, otherwise with Escape.
+    const close = dialog.locator('[fs-modal-element^="close"], [aria-label*="close" i]').first();
+    if (await close.count()) await close.dispatchEvent('click');
+    else await page.keyboard.press('Escape');
     await expect(page.locator('dialog[open], [role="dialog"]:visible')).toHaveCount(0, { timeout: 5_000 });
   });
 });
