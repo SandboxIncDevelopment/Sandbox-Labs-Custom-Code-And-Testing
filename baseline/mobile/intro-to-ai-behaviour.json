@@ -73,7 +73,8 @@
   "landmarks": {
     "header": 1,
     "nav": [
-      "(no label)"
+      "(no label)",
+      "On this page"
     ],
     "main": 1,
     "footer": 1
@@ -84,10 +85,21 @@
   "navLinks": [
     "Skip to content -> /intro-to-ai#main",
     " -> /",
+    "About -> /#Who-We-Are-Section",
     "Our approach -> /our-approach",
+    "Research & insights -> /research",
     "Intro to AI -> /intro-to-ai",
     "AI-Accelerator -> /accelerator-program",
-    "Sandbox Inc. -> https://www.sandboxinc.ca/"
+    "Sandbox Inc. -> https://www.sandboxinc.ca/",
+    "What is AI? -> /intro-to-ai#what-is-ai",
+    "A brief history -> /intro-to-ai#history",
+    "Test your knowledge -> /intro-to-ai#knowledge-check",
+    "How it works -> /intro-to-ai#how-it-works",
+    "What LLMs can and can't do -> /intro-to-ai#llms",
+    "Reasoning and agentic AI -> /intro-to-ai#reasoning",
+    "Risks -> /intro-to-ai#risks",
+    "Public-interest AI -> /intro-to-ai#public-interest",
+    "References -> /intro-to-ai#references"
   ],
   "currentPage": [
     "Skip to content",
@@ -100,7 +112,7 @@
     "revealed": 1
   },
   "images": {
-    "total": 4,
+    "total": 3,
     "missingAlt": 0,
     "decorative": 0
   },

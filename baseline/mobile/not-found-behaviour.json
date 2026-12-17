@@ -23,7 +23,9 @@
   "skipLink": [],
   "navLinks": [
     " -> /this-page-does-not-exist",
+    "About -> /#Who-We-Are-Section",
     "Our Approach -> /our-approach",
+    "Research & insights -> /research",
     "AI-Accelerator -> /accelerator-program",
     "Sandbox Inc. -> https://www.sandboxinc.ca/"
   ],

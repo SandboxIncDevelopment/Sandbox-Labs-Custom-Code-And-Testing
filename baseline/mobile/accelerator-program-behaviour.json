@@ -1,7 +1,9 @@
 {
-  "title": "Accelerator Program",
+  "title": "Public-Interest AI Accelerator | Sandbox Labs",
   "lang": "en",
-  "htmlClasses": [],
+  "htmlClasses": [
+    "sb-anim"
+  ],
   "globals": [
     "jQuery",
     "Webflow",
@@ -10,54 +12,44 @@
     "SplitType"
   ],
   "headings": [
-    "h1: Public-Interest AIAccelerator",
+    "h1: Public-Interest AI Accelerator",
     "h2: Overview",
-    "h2: Why a Public-Interest AI Accelerator?",
-    "h2: A Look into our First Edition – Spring 2026",
+    "h2: Why this Accelerator?",
+    "h2: About this program",
+    "h3: What you'll do",
+    "h3: What you'll gain",
+    "h3: Who should apply",
+    "h3: Program fee and accessibility",
     "h2: Session schedule",
-    "h3: Introduction: AI & Public-Interest AI",
-    "h3: AI Today: Supply Chains & Geopolitics",
-    "h3: AI Context for Action: Techno-Politics, Risks, and Opportunities for Democratic Societies",
-    "h3: Ethical AI: Governing AI in the Public Interest",
-    "h3: AI & Law: Rights & Limitations of Rights",
-    "h3: Building & Implementing Public AI: Technology & Policy",
-    "h3: AI for Government & Social Impact",
-    "h3: Public-Interest AI in Catalonia: Leading-Edge Innovation on the Ground",
-    "h3: Final Project Showcase & Networking Event",
+    "h3: Governing AI in the Public Interest: Issues and Challenges+",
+    "h3: Technology Deep Dive I: The AI Stack; Open, Public and Community AI+",
+    "h3: Technology Deep Dive II: AI Functionalities and Applications+",
+    "h3: AI in Government and Public Services+",
+    "h3: AI, the Environment and Science+",
+    "h3: AI in Educational Systems+",
+    "h3: AI & the Economy+",
+    "h3: AI, Skills and the Future of Work+",
+    "h3: Governing AI: Law, Institutions and Civil Society+",
+    "h3: Final Project Showcase and Networking+",
     "h2: SPEAKERS",
     "h3: Meet some of our speakers",
-    "h3: Patricia Mangeol",
-    "h2: Patricia Mangeol",
-    "h3: Albert Cañigueral Bagó",
-    "h2: Albert Cañigueral Bagó",
-    "h3: Felix Sieker",
+    "h2: Ready to apply?",
+    "h3: Join the Spring 2027 cohort, April 1 to June 3.",
+    "h2: Our first edition – Spring 2026",
     "h2: Felix Sieker",
-    "h3: Alek Tarkowski",
     "h2: Alek Tarkowski",
-    "h3: Simona Levi",
     "h2: Simona Levi",
-    "h3: Javi Creus",
     "h2: Javi Creus",
-    "h3: B Cavello",
     "h2: B Cavello",
-    "h3: Tatiana Fernández",
     "h2: Tatiana Fernández",
-    "h3: Maja Bogataj Jančič",
     "h2: Maja Bogataj Jančič",
-    "h3: Migle Laukyte",
     "h2: Migle Laukyte",
-    "h3: Joshua Tan",
     "h2: Joshua Tan",
-    "h3: Rodrigo Cetina",
-    "h2: Rodrigo Cetina",
-    "h2: next cohort",
-    "h3: Stay connect and join the next cohort",
-    "h2: Who we are",
-    "h3: Boaz Beeri",
-    "h3: Patricia Mangeol",
-    "h3: Luca Cominassi",
-    "h2: Interested and want to learn more? Reach out and we will be in touch.",
-    "h1: Public-InterestAI Accelerator Program"
+    "h2: Patricia Mangeol",
+    "h2: Rodrigo Cetina Presuel",
+    "h2: Albert Cañigueral Bagó",
+    "h2: Carole Viaene",
+    "h2: Stuart Elliott"
   ],
   "landmarks": {
     "header": 1,
@@ -73,7 +65,9 @@
   "navLinks": [
     "Skip to content -> /accelerator-program#main",
     " -> /",
+    "About -> /#Who-We-Are-Section",
     "Our approach -> /our-approach",
+    "Research & insights -> /research",
     "Intro to AI -> /intro-to-ai",
     "AI-Accelerator -> /accelerator-program",
     "Sandbox Inc. -> https://www.sandboxinc.ca/"
@@ -83,21 +77,21 @@
     "AI-Accelerator"
   ],
   "scrollAnimations": {
-    "total": 11,
-    "revealed": 10
+    "total": 1,
+    "revealed": 1
   },
   "images": {
     "total": 24,
     "missingAlt": 0,
-    "decorative": 23
+    "decorative": 14
   },
   "media": [],
   "dialogs": {
-    "total": 12,
+    "total": 14,
     "openOnLoad": 0
   },
   "expanders": {
-    "total": 25,
+    "total": 51,
     "open": 0
   },
   "tabs": [],

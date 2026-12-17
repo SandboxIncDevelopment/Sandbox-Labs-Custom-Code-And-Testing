@@ -1,7 +1,9 @@
 {
   "title": "Our Approach",
   "lang": "en",
-  "htmlClasses": [],
+  "htmlClasses": [
+    "sb-anim"
+  ],
   "globals": [
     "jQuery",
     "Webflow",
@@ -17,11 +19,6 @@
     "h2: Ideation and user testing",
     "h2: Prototyping",
     "h2: Solutions development and dissemination",
-    "h2: RESEARCH AND INSIGHTS",
-    "h3: The Apprenticeship Journeys Platform: Background Research",
-    "h3: Changing the Narrative: New Strategies to Enhance Access to Post-Secondary Education in the Age of Digital Media and Technology",
-    "h3: The future of AI: Harnessing the power of AI to improve children’s lives (Research Contribution)",
-    "h3: Changing Views of Washington Parents and Young Adults on College and Financial Aid After the 2025 WA Grant Campaign",
     "h2: CASE STUDIES",
     "h1: Our approach",
     "h1: Our approach",
@@ -54,7 +51,9 @@
   "navLinks": [
     "Skip to content -> /our-approach#main",
     " -> /",
+    "About -> /#Who-We-Are-Section",
     "Our approach -> /our-approach",
+    "Research & insights -> /research",
     "Intro to AI -> /intro-to-ai",
     "AI-Accelerator -> /accelerator-program",
     "Sandbox Inc. -> https://www.sandboxinc.ca/"
@@ -68,9 +67,9 @@
     "revealed": 1
   },
   "images": {
-    "total": 19,
+    "total": 15,
     "missingAlt": 0,
-    "decorative": 18
+    "decorative": 14
   },
   "media": [
     "iframe | https://player.vimeo.com/video/1129291555?background=1&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1"
