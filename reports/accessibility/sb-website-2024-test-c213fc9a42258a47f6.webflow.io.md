@@ -9,7 +9,7 @@ This report is produced by automated checks. They find a share of real problems,
 - **WCAG 2.2 A/AA failures:** 2 rules, 28 elements.
 - **By severity:** 28 serious.
 - **Best-practice findings:** 3 rules, 112 elements.
-- **Needs a human decision:** 4 rules, 141 elements.
+- **Needs a human decision:** 4 rules, 74 elements.
 
 ## WCAG failures
 
@@ -72,9 +72,9 @@ Not WCAG failures on their own, but they usually make a page harder to use with 
 
 | Rule | Severity | WCAG | Pages | Elements |
 |---|---|---|---|---|
-| [All page content should be contained by landmarks](https://dequeuniversity.com/rules/axe/4.14/region?application=playwright) | moderate |  | 7 | 101 |
+| [All page content should be contained by landmarks](https://dequeuniversity.com/rules/axe/4.14/region?application=playwright) | moderate |  | 7 | 99 |
+| [Document should have one main landmark](https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright) | moderate |  | 7 | 7 |
 | [The skip-link target should exist and be focusable](https://dequeuniversity.com/rules/axe/4.14/skip-link?application=playwright) | moderate |  | 6 | 6 |
-| [Document should have one main landmark](https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright) | moderate |  | 5 | 5 |
 
 ### All page content should be contained by landmarks
 
@@ -89,7 +89,22 @@ Rule `region`. Pages: accelerator-program, college-toolkit-casestudy, dive-cases
 - **accelerator-program** `.overview-section`
   - `<section id="Who-We-Are-Section" class="overview-section accelerator-2027">`
   - Fix any of the following: Some page content is not contained by landmarks
-- ...and 98 more.
+- ...and 96 more.
+
+### Document should have one main landmark
+
+Rule `landmark-one-main`. Pages: accelerator-program, college-toolkit-casestudy, dive-casestudy, home, liuna-506-casestudy, not-found, our-approach.
+
+- **college-toolkit-casestudy** `html`
+  - `<html data-wf-domain="sb-website-2024-test-c213fc9a42258a47f6.webflow.io" data-wf-page="691c7d7a593d67f29fb205f4" data-wf-site="691b51749e610024e9673498" lang="en" class=" w-mod-js w-mod-ix">`
+  - Fix all of the following: Document does not have a main landmark
+- **dive-casestudy** `html`
+  - `<html data-wf-domain="sb-website-2024-test-c213fc9a42258a47f6.webflow.io" data-wf-page="691cba9f435f5d6a1550af11" data-wf-site="691b51749e610024e9673498" lang="en" class=" w-mod-js w-mod-ix">`
+  - Fix all of the following: Document does not have a main landmark
+- **liuna-506-casestudy** `html`
+  - `<html data-wf-domain="sb-website-2024-test-c213fc9a42258a47f6.webflow.io" data-wf-page="691cb35c4825112427bccf57" data-wf-site="691b51749e610024e9673498" lang="en" class=" w-mod-js w-mod-ix">`
+  - Fix all of the following: Document does not have a main landmark
+- ...and 4 more.
 
 ### The skip-link target should exist and be focusable
 
@@ -106,21 +121,6 @@ Rule `skip-link`. Pages: accelerator-program, college-toolkit-casestudy, dive-ca
   - Fix any of the following: No skip link target
 - ...and 3 more.
 
-### Document should have one main landmark
-
-Rule `landmark-one-main`. Pages: college-toolkit-casestudy, dive-casestudy, liuna-506-casestudy, not-found, our-approach.
-
-- **college-toolkit-casestudy** `html`
-  - `<html data-wf-domain="sb-website-2024-test-c213fc9a42258a47f6.webflow.io" data-wf-page="691c7d7a593d67f29fb205f4" data-wf-site="691b51749e610024e9673498" lang="en" class=" w-mod-js w-mod-ix">`
-  - Fix all of the following: Document does not have a main landmark
-- **dive-casestudy** `html`
-  - `<html data-wf-domain="sb-website-2024-test-c213fc9a42258a47f6.webflow.io" data-wf-page="691cba9f435f5d6a1550af11" data-wf-site="691b51749e610024e9673498" lang="en" class=" w-mod-js w-mod-ix">`
-  - Fix all of the following: Document does not have a main landmark
-- **liuna-506-casestudy** `html`
-  - `<html data-wf-domain="sb-website-2024-test-c213fc9a42258a47f6.webflow.io" data-wf-page="691cb35c4825112427bccf57" data-wf-site="691b51749e610024e9673498" lang="en" class=" w-mod-js w-mod-ix">`
-  - Fix all of the following: Document does not have a main landmark
-- ...and 2 more.
-
 ## Needs a human decision
 
 The scanner could not tell whether these pass, most often colour contrast over an image, video or gradient.
@@ -128,9 +128,9 @@ The scanner could not tell whether these pass, most often colour contrast over a
 | Rule | Severity | WCAG | Pages | Elements |
 |---|---|---|---|---|
 | [Frames should be tested with axe-core](https://dequeuniversity.com/rules/axe/4.14/frame-tested?application=playwright) | critical |  | 6 | 13 |
-| [Elements must meet minimum color contrast ratio thresholds](https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright) | serious | 1.4.3 | 4 | 125 |
+| [Elements must meet minimum color contrast ratio thresholds](https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright) | serious | 1.4.3 | 3 | 57 |
+| [Elements must only use permitted ARIA attributes](https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright) | serious | 4.1.2 | 1 | 2 |
 | [Elements must have their visible text as part of their accessible name](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright) | serious | 2.5.3 | 1 | 2 |
-| [Elements must only use permitted ARIA attributes](https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright) | serious | 4.1.2 | 1 | 1 |
 
 ## Keyboard walk
 
@@ -144,7 +144,7 @@ Pressing Tab from the top of each page to the end.
 | college-toolkit-casestudy | 24 | yes | yes | 0 | 0 | 0 | 0 | 5 |
 | dive-casestudy | 20 | yes | yes | 0 | 0 | 0 | 0 | 1 |
 | home | 24 | yes | yes | 0 | 0 | 0 | 0 | 1 |
-| intro-to-ai | 76 | yes | yes | 0 | 0 | 0 | 0 | 0 |
+| intro-to-ai | 53 | yes | yes | 0 | 0 | 0 | 0 | 0 |
 | liuna-506-casestudy | 23 | yes | yes | 0 | 0 | 0 | 0 | 4 |
 | not-found | 17 | yes | no | 0 | 0 | 0 | 0 | 1 |
 | our-approach | 31 | yes | yes | 0 | 0 | 0 | 0 | 1 |
@@ -153,11 +153,11 @@ Pressing Tab from the top of each page to the end.
 
 | Page | Tab stops | Reached the end | Skip link | No visible focus | Focus on hidden element | Focus covered | Mouse-only controls | Video frames in tab order |
 |---|---|---|---|---|---|---|---|---|
-| accelerator-program | 51 | yes | yes | 0 | 0 | 0 | 0 | 0 |
+| accelerator-program | 52 | yes | yes | 0 | 0 | 0 | 0 | 0 |
 | college-toolkit-casestudy | 19 | yes | yes | 0 | 0 | 0 | 0 | 5 |
 | dive-casestudy | 15 | yes | yes | 0 | 0 | 0 | 0 | 1 |
-| home | 19 | yes | yes | 0 | 0 | 3 | 0 | 1 |
-| intro-to-ai | 71 | yes | yes | 0 | 0 | 1 | 0 | 0 |
+| home | 19 | yes | yes | 0 | 0 | 0 | 0 | 1 |
+| intro-to-ai | 48 | yes | yes | 0 | 0 | 1 | 0 | 0 |
 | liuna-506-casestudy | 18 | yes | yes | 0 | 0 | 0 | 0 | 4 |
 | not-found | 13 | yes | no | 0 | 0 | 0 | 0 | 1 |
 | our-approach | 22 | yes | yes | 0 | 0 | 0 | 0 | 1 |
@@ -166,7 +166,6 @@ Pressing Tab from the top of each page to the end.
 
 The focused element sits underneath something else, such as a fixed navigation bar.
 
-- **home**: `a.link-4 "Sandbox Inc."` (mobile only), `a.ai-accelerator-hero-link "Our approach"` (mobile only), `a.ai-accelerator-hero-link "Explore our team"` (mobile only)
 - **intro-to-ai**: `button.risk-card "Data privacyData privacy is an individual’s ability to contr"` (mobile only)
 
 ### Controls that only work with a mouse
@@ -188,7 +187,7 @@ Focusable elements smaller than 24 by 24 CSS pixels (WCAG 2.5.8).
 
 - **Every page** (navigation and footer): `a.footer-link-2 "Our approach" (159x20)`, `a.footer-link-2 "Research & insights" (159x20)`, `a.footer-link-2 "Intro to AI" (159x20)`, `a.footer-link-2 "AI-Accelerator" (159x20)`, `a.footer-link-2 "Clients" (54x20)`, `a.footer-link-2 "Sandbox Inc" (98x20)`, `a.footer-link "info@sandboxinc.ca" (147x20)`, `a.footer-small-link-2 "Terms of use" (91x20)`, `a.footer-small-link-2 "Privacy policy" (100x20)`, `a.footer-link-2 "Our approach" (143x20)`, `a.footer-link-2 "Research & insights" (143x20)`, `a.footer-link-2 "Intro to AI" (143x20)`, `a.footer-link-2 "AI-Accelerator" (143x20)`, `a.footer-link-2 "Clients" (50x20)`, `a.footer-link-2 "Sandbox Inc" (88x20)`
 - **accelerator-program**: `a.link-5 "UPF-Barcelona School of Management" (277x20)` (desktop only), `a.link-5 "Sandbox Labs" (100x20)` (desktop only), `a.link-5 "Norrsken House Barcelona" (191x20)` (desktop only), `a.link-5 "UPF-Barcelona School of Management" (266x19)` (mobile only), `a.link-5 "Sandbox Labs" (99x19)` (mobile only), `a.link-5 "Norrsken House Barcelona" (182x19)` (mobile only)
-- **intro-to-ai**: `button.gt "LLMs" (40x23)` (desktop only), `button.gt "AI agents" (67x23)` (desktop only), `a. "community of experts and practitioners" (312x23)` (desktop only), `a.footer-link-3 "Terms of use" (91x19)`, `a.footer-link-3 "Privacy policy" (100x19)`, `button.gt "patterns" (60x23)` (mobile only), `button.gt "generative AI" (95x23)` (mobile only), `button.gt "training text" (85x23)` (mobile only), `button.gt "model" (42x22)` (mobile only), `button.gt "neural network" (104x22)` (mobile only), and 4 more
+- **intro-to-ai**: `button.tj-seg "Today: The future of AI is still being written" (81x22)` (desktop only), `button.gt "LLMs" (40x23)` (desktop only), `button.gt "AI agents" (67x23)` (desktop only), `a. "community of experts and practitioners" (312x23)` (desktop only), `a.footer-link-3 "Terms of use" (91x19)`, `a.footer-link-3 "Privacy policy" (100x19)`, `button.gt "patterns" (60x23)` (mobile only), `button.gt "generative AI" (95x23)` (mobile only), `button.tj-seg "Today: The future of AI is still being written" (22x22)` (mobile only), `button.gt "training text" (85x23)` (mobile only), and 6 more
 - **home**: `a.link-4 "Sandbox Inc." (102x23)` (mobile only)
 
 ### Page structure
