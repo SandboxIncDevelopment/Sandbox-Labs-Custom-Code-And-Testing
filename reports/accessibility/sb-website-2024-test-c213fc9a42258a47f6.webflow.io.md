@@ -72,7 +72,7 @@ Rule `frame-title`. Pages: college-toolkit-casestudy, dive-casestudy, home, liun
 Rule `aria-prohibited-attr`. Pages: home.
 
 - **home** `.paragraph---l-3`
-  - `<p class="paragraph---l-3 centre-align" aria-label="Where research and creative minds converge to investigate problems, generate ideas, and bring solutions to life that empower learners, communities, and organizations.">`
+  - `<p class="paragraph---l-3 centre-align sb-hero-in" aria-label="Where research and creative minds converge to investigate problems, generate ideas, and bring solutions to life that empower learners, communities, and organ`
   - Fix all of the following: aria-label attribute cannot be used on "p" elements with no valid role attribute.
 
 ## Best-practice findings
@@ -195,7 +195,7 @@ Focusable elements with no text or label.
 
 Focusable elements smaller than 24 by 24 CSS pixels (WCAG 2.5.8).
 
-- **Every page** (navigation and footer): `a.footer-link-2 "Our approach" (159x20)`, `a.footer-link-2 "Research & Insights" (159x20)`, `a.footer-link-2 "Intro to AI" (159x20)`, `a.footer-link-2 "AI-Accelerator" (159x20)`, `a.footer-link-2 "Clients" (54x20)`, `a.footer-link-2 "Sandbox Inc" (98x20)`, `a.footer-link "info@sandboxinc.ca" (147x20)`, `a.footer-small-link-2 "Terms of use" (91x20)`, `a.footer-small-link-2 "Privacy policy" (100x20)`, `a.footer-link-2 "Our approach" (143x20)`, `a.footer-link-2 "Research & Insights" (143x20)`, `a.footer-link-2 "Intro to AI" (143x20)`, `a.footer-link-2 "AI-Accelerator" (143x20)`, `a.footer-link-2 "Clients" (50x20)`, `a.footer-link-2 "Sandbox Inc" (88x20)`
+- **Every page** (navigation and footer): `a.footer-link-2 "Our approach" (159x20)`, `a.footer-link-2 "Research & insights" (159x20)`, `a.footer-link-2 "Intro to AI" (159x20)`, `a.footer-link-2 "AI-Accelerator" (159x20)`, `a.footer-link-2 "Clients" (54x20)`, `a.footer-link-2 "Sandbox Inc" (98x20)`, `a.footer-link "info@sandboxinc.ca" (147x20)`, `a.footer-small-link-2 "Terms of use" (91x20)`, `a.footer-small-link-2 "Privacy policy" (100x20)`, `a.footer-link-2 "Our approach" (143x20)`, `a.footer-link-2 "Research & insights" (143x20)`, `a.footer-link-2 "Intro to AI" (143x20)`, `a.footer-link-2 "AI-Accelerator" (143x20)`, `a.footer-link-2 "Clients" (50x20)`, `a.footer-link-2 "Sandbox Inc" (88x20)`
 - **accelerator-program**: `a.link-5 "UPF-Barcelona School of Management" (277x20)` (desktop only), `a.link-5 "Sandbox Labs" (100x20)` (desktop only), `a.link-5 "Norrsken House Barcelona" (191x20)` (desktop only), `a.link-5 "UPF-Barcelona School of Management" (266x19)` (mobile only), `a.link-5 "Sandbox Labs" (99x19)` (mobile only), `a.link-5 "Norrsken House Barcelona" (182x19)` (mobile only)
 - **intro-to-ai**: `button.gt "LLMs" (40x23)` (desktop only), `button.gt "AI agents" (67x23)` (desktop only), `a. "community of experts and practitioners" (312x23)` (desktop only), `a.footer-link-3 "Terms of use" (91x19)`, `a.footer-link-3 "Privacy policy" (100x19)`, `button.gt "patterns" (60x23)` (mobile only), `button.gt "generative AI" (95x23)` (mobile only), `button.gt "training text" (85x23)` (mobile only), `button.gt "model" (42x22)` (mobile only), `button.gt "neural network" (104x22)` (mobile only), and 4 more
 - **home**: `a.link-4 "Sandbox Inc." (102x23)` (mobile only)
