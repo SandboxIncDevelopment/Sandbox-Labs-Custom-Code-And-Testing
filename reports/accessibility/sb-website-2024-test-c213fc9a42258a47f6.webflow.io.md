@@ -1,6 +1,6 @@
 # Accessibility audit: sb-website-2024-test-c213fc9a42258a47f6.webflow.io
 
-Run 2026-12-17 against https://sb-website-2024-test-c213fc9a42258a47f6.webflow.io. 8 pages, at desktop and mobile sizes.
+Run 2026-12-18 against https://sb-website-2024-test-c213fc9a42258a47f6.webflow.io. 8 pages, at desktop and mobile sizes.
 
 This report is produced by automated checks. They find a share of real problems, not all of them: a screen reader pass and a human review of alt text, link wording and motion are still needed.
 
