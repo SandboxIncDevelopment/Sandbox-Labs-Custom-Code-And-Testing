@@ -1,0 +1,133 @@
+{
+  "site": "sb-website-2024-test-c213fc9a42258a47f6.webflow.io",
+  "baseURL": "https://sb-website-2024-test-c213fc9a42258a47f6.webflow.io",
+  "date": "2026-12-18",
+  "runUrl": "https://github.com/SandboxIncDevelopment/Sandbox-Labs-Custom-Code-And-Testing/actions/runs/50346234505",
+  "baselineCommit": "033d3488934427f1914020300211a86aa9175ed2",
+  "totals": {
+    "passed": 33,
+    "failed": 6,
+    "passedOnRetry": 0,
+    "skipped": 1,
+    "differences": 6,
+    "pagesWithDifferences": 3
+  },
+  "differences": [
+    {
+      "page": "accelerator-program",
+      "size": "mobile",
+      "check": "screenshot",
+      "detail": "The page looks different from the baseline screenshot.",
+      "diffImage": "images/mobile/accelerator-program-diff.png",
+      "actualImage": "images/mobile/accelerator-program-actual.png",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Labs-Custom-Code-And-Testing/blob/033d3488934427f1914020300211a86aa9175ed2/baseline/mobile/accelerator-program.png"
+    },
+    {
+      "page": "home",
+      "size": "mobile",
+      "check": "screenshot",
+      "detail": "The page looks different from the baseline screenshot.",
+      "diffImage": "images/mobile/home-diff.png",
+      "actualImage": "images/mobile/home-actual.png",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Labs-Custom-Code-And-Testing/blob/033d3488934427f1914020300211a86aa9175ed2/baseline/mobile/home.png"
+    },
+    {
+      "page": "intro-to-ai",
+      "size": "desktop",
+      "check": "behaviour",
+      "detail": "18 lines no longer present, 8 new.",
+      "actualFile": "data/desktop/intro-to-ai-behaviour-actual.json",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Labs-Custom-Code-And-Testing/blob/033d3488934427f1914020300211a86aa9175ed2/baseline/desktop/intro-to-ai-behaviour.json",
+      "lines": [
+        "- \"h3: The field gets its name\",",
+        "- \"h3: The Logic Theorist\",",
+        "- \"h3: The first “AI winter”\",",
+        "- \"h3: Expert systems\",",
+        "- \"h3: A second winter\",",
+        "- \"h3: Deep learning takes off\",",
+        "- \"h3: The transformer\",",
+        "- \"h3: The first GPT\",",
+        "- \"h3: Language models get much bigger\",",
+        "- \"h3: Pictures from words, for everyone\",",
+        "- \"h3: Models that “think” before answering\",",
+        "- \"h3: Cheaper reasoning shakes the industry\",",
+        "- \"h3: AI brings video to life\",",
+        "- \"h3: AI starts doing the work\",",
+        "- \"#main\"",
+        "- \"Test your knowledge -> /intro-to-ai#knowledge-check\",",
+        "- \"total\": 3,",
+        "- \"decorative\": 0",
+        "+ \"h3: AI gets its name, and its first program\",",
+        "+ \"h3: The transformer and the first GPT\",",
+        "+ \"h3: AI that reasons, then gets cheaper\",",
+        "+ \"h3: Introducing Agentic AI\",",
+        "+ \"#main\",",
+        "+ \"#how-it-works\"",
+        "+ \"total\": 20,",
+        "… 1 more lines"
+      ]
+    },
+    {
+      "page": "intro-to-ai",
+      "size": "desktop",
+      "check": "screenshot",
+      "detail": "The page looks different from the baseline screenshot.",
+      "diffImage": "images/desktop/intro-to-ai-diff.png",
+      "actualImage": "images/desktop/intro-to-ai-actual.png",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Labs-Custom-Code-And-Testing/blob/033d3488934427f1914020300211a86aa9175ed2/baseline/desktop/intro-to-ai.png"
+    },
+    {
+      "page": "intro-to-ai",
+      "size": "mobile",
+      "check": "behaviour",
+      "detail": "18 lines no longer present, 8 new.",
+      "actualFile": "data/mobile/intro-to-ai-behaviour-actual.json",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Labs-Custom-Code-And-Testing/blob/033d3488934427f1914020300211a86aa9175ed2/baseline/mobile/intro-to-ai-behaviour.json",
+      "lines": [
+        "- \"h3: The field gets its name\",",
+        "- \"h3: The Logic Theorist\",",
+        "- \"h3: The first “AI winter”\",",
+        "- \"h3: Expert systems\",",
+        "- \"h3: A second winter\",",
+        "- \"h3: Deep learning takes off\",",
+        "- \"h3: The transformer\",",
+        "- \"h3: The first GPT\",",
+        "- \"h3: Language models get much bigger\",",
+        "- \"h3: Pictures from words, for everyone\",",
+        "- \"h3: Models that “think” before answering\",",
+        "- \"h3: Cheaper reasoning shakes the industry\",",
+        "- \"h3: AI brings video to life\",",
+        "- \"h3: AI starts doing the work\",",
+        "- \"#main\"",
+        "- \"Test your knowledge -> /intro-to-ai#knowledge-check\",",
+        "- \"total\": 3,",
+        "- \"decorative\": 0",
+        "+ \"h3: AI gets its name, and its first program\",",
+        "+ \"h3: The transformer and the first GPT\",",
+        "+ \"h3: AI that reasons, then gets cheaper\",",
+        "+ \"h3: Introducing Agentic AI\",",
+        "+ \"#main\",",
+        "+ \"#how-it-works\"",
+        "+ \"total\": 20,",
+        "… 1 more lines"
+      ]
+    },
+    {
+      "page": "intro-to-ai",
+      "size": "mobile",
+      "check": "screenshot",
+      "detail": "The page looks different from the baseline screenshot.",
+      "diffImage": "images/mobile/intro-to-ai-diff.png",
+      "actualImage": "images/mobile/intro-to-ai-actual.png",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Labs-Custom-Code-And-Testing/blob/033d3488934427f1914020300211a86aa9175ed2/baseline/mobile/intro-to-ai.png"
+    }
+  ],
+  "passedOnRetry": [],
+  "skipped": [
+    {
+      "page": "",
+      "size": "desktop",
+      "check": "mobile menu opens and its links work"
+    }
+  ]
+}

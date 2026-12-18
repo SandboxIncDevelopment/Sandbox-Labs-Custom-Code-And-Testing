@@ -1,0 +1,123 @@
+{
+  "title": "Introduction to AI | Sandbox Labs",
+  "lang": "en",
+  "htmlClasses": [
+    "has-reveal"
+  ],
+  "globals": [
+    "jQuery",
+    "Webflow",
+    "gsap",
+    "ScrollTrigger",
+    "SplitType"
+  ],
+  "headings": [
+    "h1: Artificial intelligence, a “brief” introduction",
+    "h2: What is artificial intelligence?",
+    "h3: Symbolic AI",
+    "h3: Machine learning",
+    "h3: Generative AI",
+    "h3: LLMs",
+    "h3: Alan Turing asks “Can machines think?”",
+    "h3: AI gets its name, and its first program",
+    "h3: “Machine learning” is coined",
+    "h3: ELIZA, the first chatbot",
+    "h3: Neural networks learn from their mistakes",
+    "h3: A computer beats the world chess champion",
+    "h3: Machines start to generate images",
+    "h3: A computer learns to play Go",
+    "h3: The transformer and the first GPT",
+    "h3: ChatGPT goes public",
+    "h3: The AI race accelerates",
+    "h3: AI that reasons, then gets cheaper",
+    "h3: Introducing Agentic AI",
+    "h3: The future of AI is still being written",
+    "h2: A brief history of AI",
+    "h2: How generative AI works",
+    "h3: Training Data",
+    "h3: Learning",
+    "h3: The model",
+    "h3: Prompt",
+    "h3: Prediction",
+    "h3: Response",
+    "h3: The prediction machine",
+    "h2: What LLMs can and can't do",
+    "h2: Reasoning models and agentic AI",
+    "h3: Reasoning models",
+    "h3: Agentic AI",
+    "h2: Risks of generative AI",
+    "h3: Individual Risks",
+    "h3: Systemic Risks",
+    "h2: Why public-interest AI matters",
+    "h3: Advancing Public-Interest AI",
+    "h2: Bias and fairness",
+    "h2: Data privacy",
+    "h2: Information accuracy",
+    "h2: Environmental cost",
+    "h2: Impact on labour",
+    "h2: Information pollution",
+    "h2: Market and power concentration",
+    "h2: AI Glossary",
+    "h2: Test your knowledge"
+  ],
+  "landmarks": {
+    "header": 1,
+    "nav": [
+      "(no label)",
+      "On this page"
+    ],
+    "main": 1,
+    "footer": 1
+  },
+  "skipLink": [
+    "#main",
+    "#how-it-works"
+  ],
+  "navLinks": [
+    "Skip to content -> /intro-to-ai#main",
+    " -> /",
+    "About -> /#Who-We-Are-Section",
+    "Our approach -> /our-approach",
+    "Research & insights -> /research",
+    "Intro to AI -> /intro-to-ai",
+    "AI-Accelerator -> /accelerator-program",
+    "Sandbox Inc. -> https://www.sandboxinc.ca/",
+    "What is AI? -> /intro-to-ai#what-is-ai",
+    "A brief history -> /intro-to-ai#history",
+    "How it works -> /intro-to-ai#how-it-works",
+    "What LLMs can and can't do -> /intro-to-ai#llms",
+    "Reasoning and agentic AI -> /intro-to-ai#reasoning",
+    "Risks -> /intro-to-ai#risks",
+    "Public-interest AI -> /intro-to-ai#public-interest",
+    "References -> /intro-to-ai#references"
+  ],
+  "currentPage": [
+    "Skip to content",
+    "Intro to AI",
+    "Strengths",
+    "Intro to AI"
+  ],
+  "scrollAnimations": {
+    "total": 1,
+    "revealed": 1
+  },
+  "images": {
+    "total": 20,
+    "missingAlt": 0,
+    "decorative": 3
+  },
+  "media": [],
+  "dialogs": {
+    "total": 9,
+    "openOnLoad": 0
+  },
+  "expanders": {
+    "total": 11,
+    "open": 0
+  },
+  "tabs": [
+    "Strengths (selected)",
+    "Weaknesses"
+  ],
+  "forms": []
+}
